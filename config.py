@@ -18,10 +18,10 @@ GIFTS = {
     "Vishakha": {
         "sisterName": "Vishakha",
         "secretCode": "PARTNERSINCRIME",
-        "giftName": "Spotify Premium",
+        "giftName": "JIO Hotstar",
         "duration": "1 Year",
         "icon": "🎧",
-        "features": ["🎵 Ad-free music", "📥 Offline listening", "⏭️ Unlimited skips"],
+        "features": ["🎬 Movies", "📺 TV Shows", "✨ Premium Streaming"],
     },
     "Neha": {
         "sisterName": "Neha",
